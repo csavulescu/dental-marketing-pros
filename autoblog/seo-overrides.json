@@ -113,7 +113,7 @@
     },
     "dental-seo-doncaster.html": {
       "description": "Win the map pack and local rankings in Doncaster. Dental SEO covering your Google Business Profile, treatment pages and reviews across the DN postcodes.",
-      "title": "Dental SEO in Doncaster | Map Pack & Local Rankings"
+      "title": "Dental SEO Doncaster | Local SEO for Dental Practices"
     },
     "dental-seo-rotherham.html": {
       "title": "Dental SEO in Rotherham | More Local Patients",
@@ -163,7 +163,8 @@
       "description": "Need more NHS or private patients in Leeds? This guide covers local SEO, Google Ads and website strategy for dental practices across the city."
     },
     "dental-marketing-in-wakefield-a-local-growth-guide.html": {
-      "description": "Need more patients in Wakefield? The practical marketing strategies dental practices in Wakefield can use to stand out and grow."
+      "description": "Need more patients in Wakefield? The practical marketing strategies dental practices in Wakefield can use to stand out and grow.",
+      "title": "Dental Marketing Wakefield: Local Growth Guide for Practices"
     },
     "google-reviews-for-dentists-how-to-get-more-and-stay-compliant.html": {
       "description": "Need more Google reviews for your dental practice? Compliant, effective ways to grow your reputation without risking GDC or ASA trouble."
@@ -175,11 +176,63 @@
       "description": "A practical dental marketing growth plan for UK practice owners: what to do each quarter to attract more patients and build lasting revenue."
     },
     "your-annual-dental-marketing-compliance-checklist.html": {
-      "description": "Use this dental marketing compliance checklist to stay within GDC and ASA rules, protect your reputation and market with confidence."
+      "description": "Use this dental marketing compliance checklist to stay within GDC and ASA rules, protect your reputation and market with confidence.",
+      "title": "Dental Marketing Compliance Checklist: Annual Review"
     },
     "dental-google-ads-ad-extensions-every-practice-should-use.html": {
       "title": "Ad Extensions for Dentists: Which Assets to Switch On",
       "description": "Sitelink, call, location and callout extensions explained for UK dental practices, and which to switch on first to lift click-through rate and cut waste."
+    },
+    "about.html": {
+      "title": "About Dental Marketing Pros | Who We Are",
+      "description": "Who we are: the team behind Dental Marketing Pros, a UClimb brand, our story and how we work with dental practices in South Yorkshire and across the UK."
+    },
+    "gdc-asa-compliant-dental-advertising-what-you-can-and-cant-say.html": {
+      "title": "Dental Marketing Compliance: GDC & ASA Advertising Rules",
+      "description": "Dental marketing compliance in plain English: the GDC and ASA rules on claims, prices, testimonials and paid ads, with links to our detailed guides."
+    },
+    "nhs-to-private-dental-practice-conversion.html": {
+      "title": "NHS to Private Dental Marketing: Converting Your Practice",
+      "description": "How to market an NHS to private dental conversion: a staged timeline, a checklist, telling patients and staying within GDC and ASA rules."
+    },
+    "local-seo-for-dentists-ranking-for-dentist-near-me.html": {
+      "title": "Local SEO for Dentists: How to Rank for Dentist Near Me"
+    },
+    "dental-seo-how-to-rank-google-map-pack.html": {
+      "title": "How Dental Practices Rank in the Google Map Pack"
+    },
+    "entity-seo-for-dental-practices-explained-simply.html": {
+      "title": "Entity SEO for Dentists: A Plain-English Guide"
+    },
+    "dental-seo-in-worksop-how-local-practices-can-rank.html": {
+      "title": "Dental SEO Worksop: How Local Practices Can Rank"
+    },
+    "writing-compliant-google-ads-copy-for-dentists.html": {
+      "title": "Compliant Google Ads Copy for Dentists: UK Rules",
+      "description": "How UK dental practices can write Google Ads copy that meets GDC, ASA and Google rules without losing click-throughs."
+    },
+    "marketing-private-treatments-in-leeds.html": {
+      "title": "Private Dentist Marketing in Leeds: Filling the Diary",
+      "description": "Practical private dentist marketing for Leeds practices: specific ways to attract private patients and fill your appointment book."
+    },
+    "marketing-private-treatments-in-huddersfield.html": {
+      "title": "Private Dentist Marketing in Huddersfield: What Works",
+      "description": "Practical private dentist marketing for Huddersfield practices: how to fill your private appointment book with the right patients."
+    },
+    "ai-search-for-dentists-in-wakefield-getting-recommended-locally.html": {
+      "description": "How Wakefield dental practices can show up in ChatGPT, Gemini and Google AI Overviews, with practical, GDC-aware steps to get recommended locally."
+    },
+    "an-ai-search-glossary-for-dental-practice-owners.html": {
+      "description": "A plain-English glossary of AI search terms for dental practice owners, from GEO and AI Overviews to entities, citations and generative search."
+    },
+    "google-ads-for-dentists-a-complete-guide-for-uk-practices.html": {
+      "description": "A practical guide to Google Ads for UK dentists: account structure, keywords, local targeting, costs, ad copy, landing pages and tracking ROI."
+    },
+    "how-to-make-your-dentists-credentials-visible-to-ai.html": {
+      "description": "AI assistants now recommend dentists to patients. How to make your dentists' credentials and qualifications clear to AI search tools, compliantly."
+    },
+    "phone-scripts-that-help-dental-receptionists-book-more-patients.html": {
+      "description": "Dental reception phone scripts that help your team turn more enquiries into booked appointments, with less awkwardness and fewer lost leads."
     }
   }
 }
